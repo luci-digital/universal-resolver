@@ -100,8 +100,8 @@
 
 		<!-- Spring Versions -->
 
-		<springframework.version>6.2.2</springframework.version>
-		<fasterxml.jackson.version>2.18.2</fasterxml.jackson.version>
+		<springframework.version>6.2.8</springframework.version>
+		<fasterxml.jackson.version>2.18.6</fasterxml.jackson.version>
 
 		<!-- OpenAPI Versions -->
 
